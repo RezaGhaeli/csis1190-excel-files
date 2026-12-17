@@ -1,8 +1,6 @@
-# Excel for Business, Hands-On
+# CSIS 1190 Excel for Business: Starter and Solution Files
 
-**Case Studies and Practice Labs for Microsoft 365 Excel**
-
-Created by [Reza Ghaeli](https://github.com/RezaGhaeli) for CSIS 1190, Excel for Business.
+Created by [Reza Ghaeli](https://github.com/RezaGhaeli) for CSIS 1190, Excel for Business (Microsoft 365 Excel).
 
 This repository holds the companion files for the course's case studies and practice labs: the starter workbook you open at the start of each one, and a finished solution to check your work against.
 
