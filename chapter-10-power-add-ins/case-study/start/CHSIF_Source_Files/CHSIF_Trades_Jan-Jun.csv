@@ -1,0 +1,11 @@
+TradeID,Trade Date,Security,Shares,Price,Member,Status
+T26001,2026-01-12,RY:Royal Bank of Canada,10,165.00,M01,Filled
+T26002,2026-01-12,XIC:iShares Core S&P/TSX Capped Composite ETF,50,40.00,M02,Filled
+T26003,2026-01-20,VFV:Vanguard S&P 500 Index ETF,15,150.00,M05,Filled
+T26004,2026-02-09,SHOP:Shopify Inc,10,150.00,M06,Filled
+T26004,2026-02-09,SHOP:Shopify Inc,10,150.00,M06,Filled
+T26005,2026-02-17,ZAG:BMO Aggregate Bond Index ETF,100,14.00,M03,Filled
+T26006,2026-03-10,ENB:Enbridge Inc,30,60.00,M07,Filled
+T26007,2026-04-14,AAPL:Apple Inc,5,320.00,M04,Filled
+T26008,2026-05-11,TD:Toronto-Dominion Bank,20,85.00,M08,Filled
+T26009,2026-06-08,XIC:iShares Core S&P/TSX Capped Composite ETF,40,42.00,M01,Filled

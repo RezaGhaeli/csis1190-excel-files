@@ -1,0 +1,11 @@
+Fraser Valley Farmers' Market - Vendor List
+Exported 01/11/2026 (dates are DD/MM/YYYY)
+VendorID	Licence No	Farm Name	Owner	Farm Town	Joined
+V01	009233	Berry Bros Farm	Dana Berry	Abbotsford	06/02/2025
+V02	002681	Golden Crust Bakery	Luis Ortega	Chilliwack	11/09/2025
+V03	007891	Valley Honey Co	Amrit Dhaliwal	Langley	10/04/2025
+V04	009042	Riverside Dairy	Kate Visser	Agassiz	09/10/2025
+V05	004931	Mission Mushrooms	Tom Nakamura	Mission	08/10/2025
+V06	002322	Hope Hills Ranch	Jess Holt	Hope	10/01/2025
+V07	002606	Fraser Flower Studio	Mira Patel	Maple Ridge	05/02/2025
+V08	009032	Surrey Samosa Stand	Hari Grewal	Surrey	01/08/2025

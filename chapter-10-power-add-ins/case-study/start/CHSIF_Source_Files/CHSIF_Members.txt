@@ -1,0 +1,9 @@
+MemberID	First Name	Last Name	Program	Team
+M01	Ava	Chen	Business	Maple
+M02	Noah	Martin	Accounting	Orca
+M03	Priya	Sandhu	Computing Studies	Maple
+M04	Liam	Tremblay	Finance	Orca
+M05	Mei	Wong	Marketing	Maple
+M06	Ethan	Brooks	Economics	Orca
+M07	Sofia	Rossi	Accounting	Maple
+M08	Arjun	Gill	Computing Studies	Orca
